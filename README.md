@@ -1,1 +1,0 @@
-# Tekmob-praktikum6
