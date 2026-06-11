@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- ios/Runner/Info.plist -->
+<!--
+  Tambahkan key-key di bawah ini ke dalam <dict> di Info.plist iOS Anda.
+  Deskripsi (NSUsageDescription) wajib diisi agar App Store menerima aplikasi.
+-->
+<plist version="1.0">
+<dict>
+
+    <!-- ── Kamera ──────────────────────────────────────────────────────── -->
+    <key>NSCameraUsageDescription</key>
+    <string>Aplikasi memerlukan akses kamera untuk mengambil foto bukti lapangan.</string>
+
+    <!-- ── Galeri / Photo Library ───────────────────────────────────────── -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Aplikasi memerlukan akses galeri untuk memilih foto bukti lapangan.</string>
+
+    <!-- ── Galeri (tambah foto) ──────────────────────────────────────────── -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Aplikasi memerlukan izin untuk menyimpan foto ke galeri perangkat Anda.</string>
+
+    <!-- ── Lokasi saat aplikasi digunakan ───────────────────────────────── -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Aplikasi memerlukan akses lokasi GPS untuk mencatat koordinat laporan lapangan.</string>
+
+    <!-- ── Lokasi selalu (opsional, hapus jika tidak diperlukan) ─────────── -->
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Aplikasi memerlukan akses lokasi GPS untuk mencatat koordinat laporan lapangan.</string>
+
+</dict>
+</plist>
